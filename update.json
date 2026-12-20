@@ -1,0 +1,80 @@
+{
+ "id": "portfinder",
+ "name": "PortFinder",
+ "version": "2.4",
+ "detect": "/SCRIPTS/TOOLS/PortFinder.lua",
+ "files": [
+  {
+   "src": "SCRIPTS/TOOLS/PortFinder.lua",
+   "dst": "/SCRIPTS/TOOLS/PortFinder.lua",
+   "size": 45776,
+   "sha256": "9432353c550e2664311710c9ac3d1f1a3e3e06f6b27b1981e82c093c3ad87740"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/buwizz2.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/buwizz2.lua",
+   "size": 3947,
+   "sha256": "1f710c5b7ee407e8e95bf1d0fe7723ac349d2906b504dde5b6682a9213be8d8e"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/buwizz3.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/buwizz3.lua",
+   "size": 4473,
+   "sha256": "a8c1953610cf95aa20c075bba3cd4973e169f384210d85515bf1799694149884"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/cityhub.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/cityhub.lua",
+   "size": 2536,
+   "sha256": "a57df7ee9ef2e0693ea707111bb777feccca1d4386a7df7c4a993b68ca5f69ea"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/duplotrain.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/duplotrain.lua",
+   "size": 2504,
+   "sha256": "e64a54d3fa160c911b1e09777fd445aebc11ce455b1b02cf5d8d730868383a23"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/generic16.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/generic16.lua",
+   "size": 1772,
+   "sha256": "45c591a4ebce3d4aaf7c198048f2802150611c1a1773e918a797e76030483310"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/mk40.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/mk40.lua",
+   "size": 3272,
+   "sha256": "08d6a927a37b10f18a00fe56ddf9d4d5e8743c10db6b23c13185bd7fcbfcb158"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/mk60.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/mk60.lua",
+   "size": 3100,
+   "sha256": "25239eb083bcd45dc89783c32fae43f7240aafe938054d5b71c15eacc5c42303"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/movehub.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/movehub.lua",
+   "size": 3442,
+   "sha256": "2db055b4df8119988f2a3c4e4febd51641cd91fbf37329ad62ecef438837349c"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/rcboxmini.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/rcboxmini.lua",
+   "size": 5941,
+   "sha256": "8af9632603034f2804d27ca6861ef056f6da118497b1ac237c190010e358ac43"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/sbrick.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/sbrick.lua",
+   "size": 2913,
+   "sha256": "589e1bf917c9278b45db211853d2bebb0ae05c97e88b5c613309aa59237f9d9b"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/technichub.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/technichub.lua",
+   "size": 2756,
+   "sha256": "103f3dfab36c3e7799df3bf6b66fdd399638d839a1c42e32db94c090aef7b70e"
+  }
+ ]
+}

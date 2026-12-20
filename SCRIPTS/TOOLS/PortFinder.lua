@@ -1,4 +1,4 @@
--- PortFinder v2.3 for EdgeTX
+-- PortFinder v2.4 for EdgeTX
 -- by MisterCreators Custom MOCs (mistercreator.de)
 --
 -- Shows your RC box on the touchscreen. Tap a port and its channel wiggles,
@@ -18,7 +18,7 @@
 local toolName = "TNS|PortFinder|TNE"
 
 local APP_NAME = "PortFinder"
-local VERSION  = "v2.3"
+local VERSION  = "v2.4"
 local CREDIT   = "by MisterCreators Custom MOCs"
 
 ---------------------------------------------------------------------
@@ -201,6 +201,20 @@ end
 ---------------------------------------------------------------------
 -- Config: language and the setup of each model
 ---------------------------------------------------------------------
+-- language shared by all MisterCreators programs (wins over the own setting)
+local LANG_FILE = "/SCRIPTS/mclang.txt"
+local function sharedLang()
+  local f = io.open(LANG_FILE, "r")
+  if not f then return nil end
+  local l = string.match(io.read(f, 64) or "", "lang=(%a%a)")
+  io.close(f)
+  if l == "de" or l == "en" then return l end
+end
+local function saveSharedLang(l)
+  local f = io.open(LANG_FILE, "w")
+  if f then io.write(f, "lang=" .. l .. "\n"); io.close(f) end
+end
+
 local function loadCfg()
   local hasLang = false
   local f = io.open(CFG_FILE, "r")
@@ -214,6 +228,8 @@ local function loadCfg()
       if m then modelSetups[m] = id end
     end
   end
+  local sl = sharedLang()
+  if sl then lang = sl; hasLang = true end
   if not hasLang and getGeneralSettings then
     local ok, gs = pcall(getGeneralSettings)
     if ok and gs and type(gs.language) == "string" and
@@ -224,6 +240,7 @@ local function loadCfg()
 end
 
 local function saveCfg()
+  if sharedLang() ~= lang then saveSharedLang(lang) end
   local f = io.open(CFG_FILE, "w")
   if f then
     io.write(f, "lang=" .. lang .. "\n")

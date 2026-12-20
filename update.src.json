@@ -1,0 +1,16 @@
+{
+ "id": "portfinder",
+ "name": "PortFinder",
+ "version": "2.4",
+ "detect": "/SCRIPTS/TOOLS/PortFinder.lua",
+ "files": [
+  {
+   "src": "SCRIPTS/TOOLS/PortFinder.lua",
+   "dst": "/SCRIPTS/TOOLS/"
+  },
+  {
+   "src": "SCRIPTS/PortFinder/layouts/*.lua",
+   "dst": "/SCRIPTS/PortFinder/layouts/"
+  }
+ ]
+}

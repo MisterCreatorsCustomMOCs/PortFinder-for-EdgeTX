@@ -2,7 +2,7 @@
 
 # PortFinder
 
-**Version 2.3** · EdgeTX Lua tool · made by **MisterCreators Custom MOCs** ([mistercreator.de](https://mistercreator.de))
+**Version 2.4** · EdgeTX Lua tool · made by **MisterCreators Custom MOCs** ([mistercreator.de](https://mistercreator.de))
 
 PortFinder shows a top view of your RC box on the transmitter's touchscreen. Tap a port and
 the matching channel wiggles back and forth a few times, so you can see right away which motor
@@ -248,6 +248,7 @@ transmitter may look slightly different.
 
 ## Changelog
 
+- **v2.4**: The language (DE / EN) is shared with all MisterCreators programs (`/SCRIPTS/mclang.txt`).
 - **Layout Generic 16 CH**: 16 plain fields for CH1–16, to test every channel without a box
   layout. Only the new file `generic16.lua` is needed, the tool itself stays at v2.3.
 - **v2.3**: Fixed: 4x BuWizz 2.0 (and other big setups) made the tool hang on the radio. Boxes
